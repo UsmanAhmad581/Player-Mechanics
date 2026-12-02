@@ -14,8 +14,9 @@ A fast, physics-based arena game built in **Unity 6** where you control a sphere
 
 | Round Start | Boss Round |
 |:---:|:---:|
-| ![Round 1](<img width="1917" height="1075" alt="Screenshot 2026-12-01 182004" src="https://github.com/user-attachments/assets/870c8fb7-7a1b-4af2-8c10-dd025a23c2a0" />
-) | ![Boss Round](docs/screenshots/boss-round.png) |
+| ![Round 1]<img width="1917" height="1075" alt="Screenshot 2026-12-01 182004" src="https://github.com/user-attachments/assets/870c8fb7-7a1b-4af2-8c10-dd025a23c2a0" />
+| ![Boss Round]<img width="1916" height="1073" alt="Screenshot 2026-12-01 182033" src="https://github.com/user-attachments/assets/80d026a2-e63d-4f65-8118-ecafaf415d69" />
+ |
 
 | Game Over | Bonus Level |
 |:---:|:---:|
