@@ -18,7 +18,7 @@ A fast, physics-based arena game built in **Unity 6** where you control a sphere
 
 | Game Over | Bonus Level |
 |:---:|:---:|
-| ![Game Over](docs/screenshots/game-over.png) | ![Bonus Level](docs/screenshots/bonus-level.png) |
+| ![Game Over]<img width="1917" height="1077" alt="Screenshot 2026-12-01 182142" src="https://github.com/user-attachments/assets/de37aef9-866f-4242-9744-829a16a4caa7" />| ![Bonus Level]<img width="1917" height="1078" alt="Screenshot 2026-12-01 182156" src="https://github.com/user-attachments/assets/21c71b81-efa9-47c8-8876-4c386c32b508" />|
 
 | Controls Screen |
 |:---:|
