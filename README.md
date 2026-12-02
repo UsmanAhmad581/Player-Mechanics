@@ -22,9 +22,8 @@ A fast, physics-based arena game built in **Unity 6** where you control a sphere
 
 | Controls Screen |
 |:---:|
-| ![Controls](docs/screenshots/controls.png) |
+| ![Controls]<img width="1913" height="1075" alt="Screenshot 2026-12-01 182218" src="https://github.com/user-attachments/assets/2bd99616-b09b-4f81-b728-6183b5a3fa93" />|
 
-> Put your screenshots in `docs/screenshots/` using the names above (or edit the paths).
 
 ---
 
