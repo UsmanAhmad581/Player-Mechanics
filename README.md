@@ -10,9 +10,7 @@ A fast, physics-based arena game built in **Unity 6** where you control a sphere
 
 | Main Menu | Gameplay |
 |:---:|:---:|
-| ![Main Menu](<img width="1917" height="1007" alt="Screenshot 2026-12-01 181902" src="https://github.com/user-attachments/assets/4283cab9-47bd-4b19-a584-a4131bb67401" />
-) | ![Gameplay](<img width="1917" height="1078" alt="Screenshot 2026-12-01 181926" src="https://github.com/user-attachments/assets/ee84e7ad-5dcf-4f62-9624-d2a55bcd3d4f" />
-) |
+| ![Main Menu]<img width="1917" height="1007" alt="Screenshot 2026-12-01 181902" src="https://github.com/user-attachments/assets/4283cab9-47bd-4b19-a584-a4131bb67401" /> | ![Gameplay]<img width="1917" height="1078" alt="Screenshot 2026-12-01 181926" src="https://github.com/user-attachments/assets/ee84e7ad-5dcf-4f62-9624-d2a55bcd3d4f" /> |
 
 | Round Start | Boss Round |
 |:---:|:---:|
